@@ -1,0 +1,16 @@
+# Source (dist is published, not src)
+src/
+
+# Config files
+tsconfig.json
+.github/
+.gitignore
+
+# Development
+examples/
+CONTRIBUTING.md
+*.log
+
+# IDE
+.vscode/
+.idea/

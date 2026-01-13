@@ -1,0 +1,54 @@
+{
+  "name": "3d-force-graph-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for building 3D force-directed graph visualizations with domain patterns for blockchain and network topology",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "3d-force-graph-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "3d-force-graph",
+    "visualization",
+    "graph",
+    "network",
+    "blockchain",
+    "cosmos",
+    "threejs",
+    "force-directed",
+    "claude"
+  ],
+  "author": "Cordtus",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cordtus/3d-force-graph-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cordtus/3d-force-graph-mcp/issues"
+  },
+  "homepage": "https://github.com/Cordtus/3d-force-graph-mcp#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,5 +1,9 @@
 # 3D Force Graph MCP Server
 
+[![CI](https://github.com/Cordtus/3d-force-graph-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Cordtus/3d-force-graph-mcp/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/3d-force-graph-mcp)](https://www.npmjs.com/package/3d-force-graph-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 An MCP (Model Context Protocol) server that provides tools for building 3D force-directed graph visualizations using the [3d-force-graph](https://github.com/vasturiano/3d-force-graph) library.
 
 ## Features
@@ -94,3 +98,15 @@ The server also provides documentation resources:
 ## License
 
 MIT
+
+## Examples
+
+See the `examples/` directory for complete working examples:
+
+- **[blockchain-visualization.js](examples/blockchain-visualization.js)** - Cosmos transaction graph with IBC transfers
+- **[network-topology.js](examples/network-topology.js)** - Infrastructure visualization with custom 3D shapes
+- **[interactive-highlighting.js](examples/interactive-highlighting.js)** - Hover highlighting and path finding
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and guidelines.
